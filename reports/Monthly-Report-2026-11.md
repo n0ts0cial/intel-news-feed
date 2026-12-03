@@ -7,22 +7,13 @@ This section provides a high-level overview of high-priority cybersecurity news 
 
 | Metric | Value |
 | :--- | :--- |
-| **Total News** | 104 |
+| **Total News** | 103 |
 | **The Hacker News** | 103 |
-| **BleepingComputer** | 1 |
+| **BleepingComputer** | 0 |
 | **Top Mentioned Indicators** | exploit, critical, malware |
 
 ## Security News Findings
 The following selection covers the security news matching our monitoring criteria.
-
----
-### Hackers exploit critical WordPress WP Rocket flaw to breach sites
-
-*Source:* **BleepingComputer** | *Published (UTC):* 2026-11-30 16:20:14Z
-
-**Introduction:** Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]...
-
-**Url:** [https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/)
 
 ---
 ### Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
