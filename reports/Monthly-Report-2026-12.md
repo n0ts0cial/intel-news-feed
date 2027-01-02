@@ -7,9 +7,9 @@ This section provides a high-level overview of high-priority cybersecurity news 
 
 | Metric | Value |
 | :--- | :--- |
-| **Total News** | 114 |
+| **Total News** | 113 |
 | **The Hacker News** | 111 |
-| **BleepingComputer** | 3 |
+| **BleepingComputer** | 2 |
 | **Top Mentioned Indicators** | exploit, critical, code execution |
 
 ## Security News Findings
@@ -95,15 +95,6 @@ The following selection covers the security news matching our monitoring criteri
 **Introduction:** PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]...
 
 **Url:** [https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/](https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/)
-
----
-### Hackers exploit critical RCE flaw in ByteDance AI agent
-
-*Source:* **BleepingComputer** | *Published (UTC):* 2026-12-29 19:17:32Z
-
-**Introduction:** A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]...
-
-**Url:** [https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/)
 
 ---
 ### Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code
